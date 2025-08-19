@@ -1,0 +1,52 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Title</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--<h1>Фильмы по жанрам</h1>-->
+<!--{% for film in films %}-->
+<!--  <div style="border:1px solid #ccc; margin:10px; padding:10px;">-->
+<!--    <h3>{{ film.title }}</h3>-->
+<!--    <p><b>Жанр:</b> {{ film.genre }}</p>-->
+<!--    <p><b>Год:</b> {{ film.year }}</p>-->
+<!--    <p><b>Режиссёр:</b> {{ film.director }}</p>-->
+<!--    <p><b>Рейтинг:</b> {{ film.rating }}</p>-->
+<!--    <p><b>Мнение:</b> {{ film.opinion }}</p>-->
+<!--    <p><i>Добавил: {{ film.added_by }}</i></p>-->
+<!--  </div>-->
+<!--{% endfor %}-->
+<!--<a href="{% url 'add_film' %}">➕ Добавить фильм</a>-->
+<!--</body>-->
+<!--</html>-->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Фильмы по жанрам</title>
+  <style>
+    body { background:#111; color:white; font-family:Arial,sans-serif; text-align:center; }
+    .film { background:#222; margin:20px auto; padding:15px; border-radius:12px; width:60%; text-align:left; }
+    h1 { margin:30px; }
+  </style>
+</head>
+<body>
+  <h1>Фильмы по жанрам 🎬</h1>
+  {% if films %}
+    {% for film in films %}
+      <div class="film">
+        <h2>{{ film.title }}</h2>
+        <p><b>Жанр:</b> {{ film.genre }}</p>
+        <p><b>Год:</b> {{ film.year }}</p>
+        <p><b>Режиссёр:</b> {{ film.director }}</p>
+        <p><b>Рейтинг:</b> {{ film.rating }}</p>
+        <p><b>Мнение:</b> {{ film.opinion }}</p>
+      </div>
+    {% endfor %}
+  {% else %}
+    <p>Фильмов пока нет. Добавьте первым!</p>
+  {% endif %}
+  <a href="{% url 'home' %}" style="color:#ff66ff;">⬅ На главную</a>
+</body>
+</html>

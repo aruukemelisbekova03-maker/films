@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<!--<h1>Добавить фильм</h1>-->
+<!--<form method="post">-->
+<!--  {% csrf_token %}-->
+<!--  {{ form.as_p }}-->
+<!--  <button type="submit">Добавить</button>-->
+<!--</form>-->
+{% extends "base.html" %}
+{% block content %}
+<h2>Добавить фильм</h2>
+<form method="post">
+    {% csrf_token %}
+    <input type="text" name="title" placeholder="Название"><br>
+    <input type="text" name="genre" placeholder="Жанр"><br>
+    <input type="text" name="year" placeholder="Год"><br>
+    <input type="text" name="director" placeholder="Режиссёр"><br>
+    <input type="text" name="rating" placeholder="Рейтинг"><br>
+    <textarea name="opinion" placeholder="Ваше мнение"></textarea><br>
+    <button type="submit">Сохранить</button>
+</form>
+{% endblock %}
+</body>
+</html>

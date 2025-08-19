@@ -1,0 +1,61 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="ru">-->
+<!--<head>-->
+<!--  <meta charset="UTF-8">-->
+<!--  <title>КиноМир</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--  <h1>🎬 Добро пожаловать в КиноМир</h1>-->
+<!--  <a href="{% url 'home' %}">О сайте</a> |-->
+<!--  <a href="{% url 'genres' %}">Жанры</a> |-->
+<!--  <a href="{% url 'register' %}">Регистрация</a>-->
+<!--  <h2>О сайте</h2>-->
+<!--  <p>Здесь вы можете узнавать о фильмах по жанрам и делиться своим мнением!</p>-->
+<!--</body>-->
+<!--</html>-->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>КиноМир</title>
+  <style>
+    body {
+      background: #000;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    h1 {
+      font-size: 48px;
+      margin-top: 100px;
+    }
+    .menu {
+      margin-top: 50px;
+    }
+    .menu a {
+      display: inline-block;
+      margin: 20px;
+      padding: 20px 40px;
+      font-size: 20px;
+      color: white;
+      background: linear-gradient(145deg, #6a0dad, #8a2be2);
+      border-radius: 15px;
+      box-shadow: 5px 5px 15px #3c004c, -5px -5px 15px #a94dff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .menu a:hover {
+      background: linear-gradient(145deg, #8a2be2, #b266ff);
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>🎬 Добро пожаловать в КиноМир</h1>
+  <div class="menu">
+    <a href="{% url 'about' %}">О сайте</a>
+    <a href="{% url 'genres' %}">Жанры</a>
+    <a href="{% url 'register' %}">Регистрация</a>
+  </div>
+</body>
+</html>
